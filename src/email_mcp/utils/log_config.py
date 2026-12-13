@@ -3,6 +3,12 @@
 IMPORTANT: with the stdio transport, stdout is the MCP protocol channel.
 Everything in this module writes to stderr. Never use print() in this project.
 """
+
+#Add this statement add the top of you File
+#from email_mcp.utils.log_config import get_logger
+
+#log = get_logger(__name__)
+
 from __future__ import annotations
 
 import logging
@@ -136,3 +142,4 @@ def get_logger(name: str) -> logging.Logger:
     
     # Logger      →     Handler      →     Formatter
     # (your message)    (where to send)    (how it looks, and hides secrets)
+    
