@@ -27,7 +27,7 @@ _VALID_LEVELS = {"DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"}
 
 # Libraries that can log raw protocol traffic (including login commands)
 # when the root level is DEBUG. We keep them quiet no matter what.
-_NOISY_LOGGERS = ("imapclient", "asyncio", "httpx", "httpcore")
+_NOISY_LOGGERS =    ("imapclient", "asyncio", "httpx", "httpcore", "httpx2", "httpcore2")
 
 # Env vars whose values must never appear in a log line.
 _SECRET_ENV_VARS = ("EMAIL_PASSWORD", "GEMINI_API_KEY")

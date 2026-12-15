@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "email": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["--directory", "${workspaceFolder}", "run", "email-mcp"],
+      "envFile": "${workspaceFolder}/.env"
+    }
+  }
+}
