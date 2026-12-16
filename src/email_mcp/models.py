@@ -3,7 +3,7 @@ from datetime import datetime
 from pydantic import BaseModel, Field
 
 # to get the basic information about the attachment
-class Attachements(BaseModel):
+class Attachments(BaseModel):
     """Attachment info only. We never return the file content"""
     filename : str
     content_type : str
@@ -56,7 +56,7 @@ class EmailMessage(BaseModel):
     body : str = Field(
         description="Body of the mail"
     )
-    attachements : list[Attachements] = Field(
+    attachements : list[Attachments] = Field(
         default_factory=list
     )
     
