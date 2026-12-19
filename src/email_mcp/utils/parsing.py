@@ -12,7 +12,7 @@ from email import message_from_bytes, policy
 from email.message import EmailMessage as PyEmailMessage
 from email.utils import getaddresses, parsedate_to_datetime
 
-from bs4 import BeautifulStoneSoup, Comment
+from bs4 import BeautifulSoup, Comment
 
 from email_mcp.models import EmailMessage, EmailSummary, Attachments
 from email_mcp.utils.log_config import get_logger
@@ -169,7 +169,7 @@ def html_to_text(html: str) -> str:
     html = html[:MAX_HTML_CHARS]
     
     try:
-        soup = BeautifulStoneSoup(html,"html.parser")
+        soup = BeautifulSoup(html,"html.parser")
         
         # 1. Remove non-text tags (with everything inside them.)
         for tags in soup.find_all(_REMOVE_TAGS):
